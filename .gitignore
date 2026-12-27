@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+dist/
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local cache and generated audio
+.cache/
+*.wav
+
+# macOS
+.DS_Store
