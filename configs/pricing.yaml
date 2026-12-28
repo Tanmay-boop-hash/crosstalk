@@ -1,0 +1,21 @@
+# All prices in INR. Used for worst-case estimates.
+max_run_inr: 25
+
+llm:
+  openai/gpt-6-luna:
+    input_per_1m_tokens: 9.72
+    output_per_1m_tokens: 48.62
+    source: RapidRouter model page
+    checked: 2026-12-28
+
+tts:
+  timbre-v3.0:
+    per_1k_chars: 2.5
+    source: upper bound from kasauti test runs
+    checked: 2026-12-28
+
+stt:
+  prisma-v3.0:
+    per_minute: 0.5
+    source: upper bound from kasauti test runs
+    checked: 2026-12-28
